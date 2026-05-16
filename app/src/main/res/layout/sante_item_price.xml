@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="package com.example.sante_priceindex&#xA;&#xA;data class SanteItem(&#xA;    val itemName: String = &quot;&quot;,&#xA;    val price: Double = 0.0,&#xA;    val unit: String = &quot;kg&quot;,&#xA;    val date: String = &quot;&quot;&#xA;)" />
+</LinearLayout>
